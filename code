@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrea ✧ Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Quicksand',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffd6f3,#e6ccff);
+color:#3b2b4a;
+}
+
+/* TOP BAR */
+.topbar{
+background:#fff;
+padding:10px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+border-bottom:2px solid #f3c6ff;
+}
+
+.dots{
+display:flex;
+gap:6px;
+}
+
+.dot{
+width:12px;
+height:12px;
+border-radius:50%;
+background:#ff9ad5;
+}
+
+/* WINDOW */
+.window{
+margin:40px auto;
+width:85%;
+background:white;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,.1);
+overflow:hidden;
+}
+
+.window-header{
+background:linear-gradient(90deg,#ffb3e6,#d9b3ff);
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+font-weight:700;
+}
+
+.window-body{
+padding:40px;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#7a3ea5;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.1rem;
+color:#5b3b6e;
+}
+
+.hearts{
+font-size:1.5rem;
+margin-bottom:10px;
+}
+
+.icons{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:15px;
+font-size:1.5rem;
+}
+
+/* SECTIONS */
+section{
+padding:60px 0;
+}
+
+h2{
+color:#7a3ea5;
+margin-bottom:20px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:#fff6ff;
+border:2px solid #f0c9ff;
+border-radius:18px;
+padding:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.folder{
+background:#ffe6fb;
+border:2px solid #f3b3ff;
+border-radius:15px;
+padding:15px;
+}
+
+/* BADGES */
+.badges{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:15px;
+}
+
+.badge{
+background:#f3d1ff;
+padding:8px 12px;
+border-radius:999px;
+font-size:.9rem;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+background:#7a3ea5;
+color:white;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<div class="dots">
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+</div>
+<div>Andrea ✧ Portfolio</div>
+<div>🤍 💗 💜</div>
+</div>
+
+<!-- WINDOW -->
+<div class="window">
+
+<div class="window-header">
+<div>💻 My Cute Portfolio</div>
+<div>✦ ✧ ✦</div>
+</div>
+
+<div class="window-body">
+
+<!-- HERO -->
+<div class="hero">
+
+<div class="hearts">🤍 💗 🤍 💗 🤍</div>
+
+<h1>Andrea</h1>
+
+<p>
+Future Pharmacist • Science Lover • Class of 2027
+</p>
+
+<p>
+Hi! I’m Andrea from Massachusetts. I love science, K-dramas, beauty,
+and creative hobbies like hair & nails 💅
+</p>
+
+<div class="icons">
+<span>💊</span>
+<span>🧪</span>
+<span>🎀</span>
+<span>💅</span>
+<span>🎬</span>
+</div>
+
+</div>
+
+<!-- ABOUT -->
+<section>
+<h2>🌸 About Me</h2>
+
+<div class="card">
+<p>
+I am a high school junior from Massachusetts (Class of 2027).
+My dream is to become a pharmacist and work in healthcare.
+</p>
+
+<br>
+
+<p>
+I enjoy creative hobbies like hair styling and nail art, and I love
+watching K-dramas and learning new things.
+</p>
+
+<div class="badges">
+<div class="badge">🧪 Science</div>
+<div class="badge">💊 Pharmacy</div>
+<div class="badge">🎀 Hair</div>
+<div class="badge">💅 Nails</div>
+<div class="badge">🎬 K-Dramas</div>
+</div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section>
+<h2>💻 Coding Projects</h2>
+
+<div class="grid">
+
+<div class="folder">
+<h3>👾 Pac-Man Game</h3>
+<p>Interactive game with movement and logic.</p>
+</div>
+
+<div class="folder">
+<h3>📐 Geometry Calculator</h3>
+<p>Calculates area, perimeter, and volume.</p>
+</div>
+
+<div class="folder">
+<h3>📱 Instagram Page</h3>
+<p>Social media-style webpage design.</p>
+</div>
+
+</div>
+</section>
+
+<!-- RESUME -->
+<section>
+<h2>📁 Resume</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Education</h3>
+<p>High School Student</p>
+<p>Massachusetts</p>
+<p>Graduation: 2027</p>
+</div>
+
+<div class="card">
+<h3>Skills</h3>
+<p>Communication, Organization, Problem Solving, Creativity</p>
+</div>
+
+<div class="card">
+<h3>Goal</h3>
+<p>Become a pharmacist in healthcare.</p>
+</div>
+
+</div>
+</section>
+
+<!-- PHOTOS -->
+<section>
+<h2>📸 Photo Gallery</h2>
+
+<div class="grid">
+
+<div class="card">💅 Nail Art</div>
+<div class="card">🎀 Hair Designs</div>
+<div class="card">🌸 Memories</div>
+<div class="card">🎓 School Life</div>
+
+</div>
+</section>
+
+</div>
+</div>
+
+<!-- FOOTER (UPDATED OPTION 2) -->
+<footer style="text-align:center;">
+🤍 Andrea 🤍<br>
+Class of 2027
+</footer>
+
+</body>
+</html>
